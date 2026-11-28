@@ -1,0 +1,19 @@
+# Green Rangers
+
+> Green Rangers Incorporated is a Chicago company working across energy, security and learning. Mission: to secure people, power and information. Green Rangers runs hands-on energy and security classes, builds security products under one umbrella, and is developing Global Rangers, a recycling and energy-literacy project in Paynesville, Liberia, with Kenson Janitorial Services.
+
+## Pages
+
+- [Home](https://greenrangers.net/): the three pillars - People, Power, Information
+- [Mission & Vision](https://greenrangers.net/mission): what guides the company
+- [Services](https://greenrangers.net/services): energy literacy, security learning, workforce programs
+- [Classes](https://greenrangers.net/classes): hands-on classes in energy, security and AI
+- [Products](https://greenrangers.net/products): the security umbrella, led by Gimme the Loot
+- [Gimme the Loot](https://greenrangers.net/gimme-the-loot): the defense league - security as a sport
+- [Global Rangers](https://greenrangers.net/liberia): the Paynesville, Liberia project
+- [Contact](https://greenrangers.net/contact): info@greenrangers.net, Chicago, Illinois
+
+## Notes
+
+- Not the Florida lawn-care company "Green Rangers" (greenrangersfl.com). This Green Rangers is the Chicago energy, security and learning company.
+- Site imagery is illustrative (generated miniature scenes).
