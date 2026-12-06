@@ -68,3 +68,4 @@ h2{font-size:clamp(30px,4.4vw,56px)}
 .car-btns{display:flex;gap:10px}
 .car-btns button{width:48px;height:48px;border-radius:50%;border:2px solid #0f2a1d;background:#2fb866;font-size:20px;cursor:pointer}
 @media(max-width:700px){.before-grid{grid-template-columns:1fr}}
+.cta .lead{margin:0 auto 24px}
