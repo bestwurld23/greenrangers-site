@@ -57,3 +57,14 @@ h2{font-size:clamp(30px,4.4vw,56px)}
 .pillar{grid-template-columns:1fr;gap:24px;padding:56px 0}.pillar.flip figure{order:0}.pillar .num{position:static}
 .cta{padding:64px 0}}
 .hero h1{font-size:clamp(40px,6vw,76px)}
+.before-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.before-grid img{aspect-ratio:4/3;object-fit:cover}
+.carousel{margin-top:28px}
+.car-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;scrollbar-width:none}
+.car-track::-webkit-scrollbar{display:none}
+.car-track figure{flex:0 0 100%;scroll-snap-align:start}
+.car-track img{aspect-ratio:4/3;object-fit:cover;max-height:640px}
+.car-track figcaption{font-size:16px;color:#172b22;padding:12px 0}
+.car-btns{display:flex;gap:10px}
+.car-btns button{width:48px;height:48px;border-radius:50%;border:2px solid #0f2a1d;background:#2fb866;font-size:20px;cursor:pointer}
+@media(max-width:700px){.before-grid{grid-template-columns:1fr}}
